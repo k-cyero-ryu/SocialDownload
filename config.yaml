@@ -1,0 +1,32 @@
+# Social Downloader Configuration
+# Add your credentials here for platforms that require login
+
+# YouTube (usually not required, but can add if needed)
+youtube:
+  username: ""
+  password: ""
+
+# Facebook
+facebook:
+  username: "darkryuudan@gmail.com"
+  password: "ce-6b~wqwD1_Ssb`$F3d"
+
+# Twitter / X
+twitter:
+  username: ""
+  password: ""
+
+# Instagram (REQUIRED for private/age-restricted content)
+instagram:
+  username: "darkryuudan@gmail.com"
+  password: "ce-6b~wqwD1_Ssb`$F3d"
+
+# General settings
+settings:
+  # Download quality: best, worst, bestvideo+bestaudio
+  quality: "best"
+  # Output template for filenames
+  output_template: "%(title)s.%(ext)s"
+  # Use cookies from browser instead of password (RECOMMENDED for Instagram/Facebook)
+  # Options: firefox, chrome, edge, chromium, safari, opera, ie
+  browser_cookies: "edge"
